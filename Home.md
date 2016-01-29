@@ -1,0 +1,1 @@
+Our documentation is hosted here http://docs.searchkit.co/stable/
